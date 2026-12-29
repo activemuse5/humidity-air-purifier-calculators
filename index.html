@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en"><head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZJWC6DHDZ5');</script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar"><meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.png" />
+<title>Humidity &amp; Air Purifier Calculators — Dehumidifier Pints, CADR, Cost (Free)</title>
+<meta name="description" content="Free humidity and air purifier calculators: AHAM dehumidifier size in pints per day, running cost and cost per pint, humidifier gallons per day, air purifier CADR sizing, filter cost, bucket emptying." />
+<link rel="canonical" href="https://activemuse5.github.io/humidity-air-purifier-calculators/" />
+<meta property="og:type" content="website" /><meta property="og:title" content="Humidity &amp; Air Purifier Calculators — Dehumidifier Pints, CADR, Cost (Free)" />
+<meta property="og:description" content="Size the machine to the room: AHAM pints for damp spaces, AHRI gallons for dry winter air, smoke CADR for clean air - and what each costs to run, free, no sign-up." />
+<meta property="og:url" content="https://activemuse5.github.io/humidity-air-purifier-calculators/" /><meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Humidity & Air Purifier Calculators",
+   "url": "https://activemuse5.github.io/humidity-air-purifier-calculators/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free humidity and air purifier calculators: AHAM dehumidifier size in pints, dehumidifier running cost and cost per pint, AHRI humidifier size in gallons per day, air purifier CADR sizing, purifier running and filter cost, bucket emptying frequency."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What size dehumidifier do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the AHAM chart: match floor area to how damp the space is. A 1,000 sq ft space that is very damp (musty smell, damp spots) needs about 17 pints a day of capacity; add 5 pints for each extra moisture source such as a bathroom or laundry in the space, which makes 22 - the smallest common portable class. Moderately damp at the same area needs 14 pints, wet 20, extremely wet 23. Tool 1 interpolates the chart for your area and names the class to buy. Fix leaks and standing water first: no portable outruns a water source."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do new dehumidifiers show fewer pints than old ones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The test changed, not the machines. Older AHAM pints were measured at 80 F and 60% relative humidity; since 2019 the US DOE rating tests at a cooler 65 F, so the identical unit carries a pint number roughly 30% lower on a new label. A unit sold years ago as 70-pint is about a 50-pint unit under today's rating. Compare labels from the same era, and when a sizing chart and a box disagree, check which test each number came from before deciding the chart is wrong."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What humidity level should a home stay at?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The US EPA guidance is below 60% relative humidity, ideally between 30% and 50%. Above that band mold and dust mites gain ground, especially on cold surfaces where local humidity runs higher than the room average. Below 30% the air feels dry, static builds up and wood furniture and flooring shrink. In cold winter weather aim at the lower half of the band - around 30-35% - because warmer, wetter indoor air condenses on cold window glass. A $15 hygrometer at breathing height on an interior wall tells you where you actually stand."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does a dehumidifier cost to run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiply watts by hours run, divide by 1,000 for kilowatt-hours, then by your price per kWh. A typical 50-pint portable drawing 550 W and actually dehumidifying 8 hours a day uses 4.4 kWh a day - about $0.79 a day or $24 a month at $0.18 per kWh. The fairer comparison between models is cost per pint removed, which comes from the efficiency rating (IEF, litres per kWh): at the ENERGY STAR minimum of 2.01 L/kWh for mid-size units, removing a pint costs roughly 4 cents at that price. Tool 2 runs both figures."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What size humidifier does a house need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Size by the moisture leaking out with exchanged air, not by the square footage printed on the box. The AHRI Guideline F method multiplies house volume by air changes per hour and by the humidity-ratio gap between indoor air (70 F at your target) and cold outdoor air. A 2,000 sq ft house with 8 ft ceilings, average tightness at 0.5 air changes an hour, holding 35% at 70 F while it is 20 F outside, loses about 6.6 gallons a day - a console or small whole-house unit. A loose, draughty house at 1.5 air changes needs roughly three times that. Tool 3 does the arithmetic."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What CADR air purifier do I need for a room?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AHAM's rule: smoke CADR (clean air delivery rate, in cubic feet per minute) at least two-thirds of the room's floor area in square feet, assuming an 8 ft ceiling. A 300 sq ft room needs a smoke CADR of 200 or more, which is about 5 air changes per hour - the level the CDC suggests aiming for. For wildfire smoke AHAM raises the bar to a smoke CADR equal to the floor area, 300 for that room. Use the smoke number, not dust or pollen, and remember CADR is measured at the highest, loudest fan speed. Tool 4 sizes by your target air changes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does an air purifier cost per year?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Electricity is usually the smaller half. A 50 W purifier running around the clock uses 438 kWh a year, about $79 at $0.18 per kWh. Filters often cost more: a $60 filter replaced every 6 months is $120 a year, for a total near $199 a year. Before buying, price the replacement filter and its change interval for the exact model - two purifiers with identical CADR can differ by $100 a year in filter costs, and a filter left in past its life quietly strangles the airflow the CADR was measured with. Tool 5 splits the two costs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often will I have to empty the dehumidifier bucket?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divide the bucket size in pints (gallons x 8) by the pints actually removed per day. A 1.6-gallon bucket holds 12.8 pints; removing 20 pints a day fills it in about 15 hours, so roughly 11 empties a week and 17.5 gallons carried to a sink. That chore is the strongest argument for a continuous-drain hose to a floor drain or condensate pump in a basement. Tool 6 works out your emptying rhythm before you commit to a bucket-only setup."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#0e7490; --accent-dark:#155e75;
+    --tint:#ecfeff; --tint-line:#a5f3fc; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:auto}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .skip-link{position:absolute;left:8px;top:-64px;z-index:100;background:var(--accent-dark);color:#fff;font-weight:700;padding:10px 16px;border-radius:0 0 10px 10px;text-decoration:none}
+  .skip-link:focus{top:0;outline:3px solid var(--ink);outline-offset:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:14px 0 8px}
+  nav.crumbs{position:static;background:none;border:0;padding:18px 0 0;font-size:.88rem;color:var(--muted)}
+  nav.crumbs ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+  nav.crumbs li{display:flex;gap:6px;align-items:center}
+  nav.crumbs li+li::before{content:"\203A";color:var(--muted)}
+  nav.crumbs a{color:var(--accent-dark);font-weight:600}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool.wide{grid-column:1 / -1}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .fields.three{grid-template-columns:1fr 1fr 1fr}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .loads{margin-bottom:14px}
+  .loadrow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end;margin-bottom:8px}
+  .loadrow .field{min-width:0}
+  .loadrow .field input{min-width:0;padding:9px 6px}
+  .loadrow .field label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .loadrow .lname{font-weight:700;font-size:.95rem;padding-bottom:10px}
+  .loadhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .warn{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 14px;color:#7f1d1d;font-size:.95rem}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+  .trust p:last-child{margin-bottom:0}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    .tool.wide{grid-column:auto}
+    .stats.four{grid-template-columns:1fr 1fr}
+    .fields.three{grid-template-columns:1fr}
+    .tool{padding:16px}
+    table.ref{font-size:.8rem}
+    table.ref th,table.ref td{padding:7px 6px}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+  @media (forced-colors: active){
+    /* Tint/shadow emphasis is forced away in this mode; replace it with edge weight. */
+    .tool,.guide,details,.trust .box,.chip,.stat,.links a,.icon{border-color:CanvasText}
+    .result,.worked{border:2px solid CanvasText}
+    .warn{border:3px double CanvasText}
+    .field input,.field select{border-color:ButtonBorder}
+    .field input:focus,.field select:focus,.skip-link:focus{outline-color:Highlight}
+    .skip-link{border:2px solid CanvasText}
+    table.ref th{border-bottom:2px solid CanvasText}
+    .am-logo{forced-color-adjust:none}
+  }
+  @media print{
+    nav,.chips,.start,.links{display:none}
+    body{background:#fff;color:#000}
+    .tool,.guide,details,.trust .box{break-inside:avoid;box-shadow:none}
+    .result,.worked{background:#fff}
+    a{color:#000;text-decoration:none}
+  }
+</style><script>var _ld=0;function _load3p(){if(_ld)return;_ld=1;setTimeout(function(){var a=document.createElement('script');a.async=true;a.src='https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5';document.head.appendChild(a);var b=document.createElement('script');b.async=true;b.crossOrigin='anonymous';b.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212';document.head.appendChild(b);},300);}addEventListener('scroll',_load3p,{passive:true,once:true});addEventListener('touchstart',_load3p,{passive:true,once:true});addEventListener('click',_load3p,{once:true});setTimeout(_load3p,6000);</script></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main"><div class="wrap"><a class="brand" href="#main"><svg class="am-logo" width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Active Muse logo" style="flex:none;vertical-align:middle;border-radius:7px"><rect width="48" height="48" rx="11" fill="#2563eb"/><rect x="11" y="7" width="26" height="34" rx="5" fill="#ffffff"/><rect x="15" y="11" width="18" height="7" rx="2" fill="#2563eb"/><circle cx="18" cy="24" r="2.4" fill="#1e293b"/><circle cx="24" cy="24" r="2.4" fill="#1e293b"/><circle cx="30" cy="24" r="2.4" fill="#1e293b"/><circle cx="18" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="24" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="30" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="18" cy="37" r="2.4" fill="#1e293b"/><circle cx="24" cy="37" r="2.4" fill="#1e293b"/><circle cx="30" cy="37" r="2.4" fill="#2563eb"/></svg> Humidity &amp; Air Purifier Calculators</a>
+<a class="nl" href="#tools">Calculators</a><a class="nl" href="#guides">Guides</a><a class="nl" href="#faq">FAQ</a><a class="nl" href="#about">About</a></div></nav>
+<main id="main" class="wrap">
+<header class="hero" id="top"><h1>Humidity &amp; Air Purifier Calculators</h1>
+<p>Indoor air goes wrong in two directions: too wet in a summer basement, where mold and dust mites move in above 60% relative humidity, and too dry in a heated winter house, where the EPA's 30-50% band collapses toward the teens. The machines that fix it are sold by three different numbers - pints per day for dehumidifiers, gallons per day for humidifiers, smoke CADR for air purifiers - and each number has a published sizing method behind it. These six free calculators run those methods (the AHAM chart, AHRI Guideline F, AHAM's two-thirds CADR rule) and then price the running costs honestly, filters and bucket trips included. Formulas are shown and your inputs never leave the browser.</p>
+<div class="chips"><span class="chip"><b>6</b> free calculators</span><span class="chip">AHAM + AHRI methods</span><span class="chip">No sign-up</span><span class="chip">Runs in your browser</span></div>
+<p class="start">Start here: <a href="#t1">what size dehumidifier do I need?</a> — then check <a href="#t4">the CADR for your room</a>.</p></header>
+<section id="tools"><h2 class="sec">The calculators</h2>
+<p class="secsub">Defaults are a worked example, not a recommendation. Swap in your floor area, dampness, watts and electricity price.</p>
+<div class="grid"><article class="tool" id="t1"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4.5 6 8 6 11a6 6 0 1 1-12 0c0-3 3-6.5 6-11z"/></svg></div><div><h3>1. Dehumidifier Size Calculator</h3><p>Pints per day from the AHAM chart, by area and dampness.</p></div></div>
+<div class="fields"><div class="field"><label for="t1-area">Floor area (sq ft)</label><input id="t1-area" type="number" step="any" value="1000"></div><div class="field"><label for="t1-level">Dampness: 1 moderate, 2 very damp, 3 wet, 4 extremely wet</label><input id="t1-level" type="number" step="any" value="2"></div><div class="field"><label for="t1-extra">Extra moisture sources (bathroom, laundry, kitchen)</label><input id="t1-extra" type="number" step="any" value="1"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Capacity needed</div><div class="big" id="t1-big">22 <small>pints per day capacity needed</small></div><div class="stats"><div class="stat"><div class="v" id="t1-s1">10.4 litres/day</div><div class="k">same capacity in litres</div></div><div class="stat"><div class="v" id="t1-s2">22-pint class</div><div class="k">smallest common size that covers it</div></div></div></div>
+<p class="formula">AHAM chart, interpolated: at 500 sq ft the four dampness levels need 10 / 12 / 14 / 16 pints a day, and each extra 500 sq ft adds 4 / 5 / 6 / 7. Add <code>5 pints per extra moisture source</code>. Dampness guide: 1 = musty in humid weather, 2 = damp spots and constant musty smell, 3 = wet floor or walls, 4 = standing water or seepage. Fix the water source first at levels 3-4.</p></article><article class="tool" id="t2"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></div><div><h3>2. Dehumidifier Running Cost</h3><p>What the compressor hours do to the electric bill.</p></div></div>
+<div class="fields"><div class="field"><label for="t2-watts">Power draw while running (watts)</label><input id="t2-watts" type="number" step="any" value="550"></div><div class="field"><label for="t2-hours">Hours actually dehumidifying per day</label><input id="t2-hours" type="number" step="any" value="8"></div><div class="field"><label for="t2-price">Electricity price ($ per kWh)</label><input id="t2-price" type="number" step="any" value="0.18"></div><div class="field"><label for="t2-pints">Water removed (pints per day)</label><input id="t2-pints" type="number" step="any" value="20"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Monthly running cost</div><div class="big" id="t2-big">$23.76 <small>per month to run</small></div><div class="stats"><div class="stat"><div class="v" id="t2-s1">4.40 kWh/day</div><div class="k">electricity used per day</div></div><div class="stat"><div class="v" id="t2-s2">4.0 cents/pint</div><div class="k">cost per pint removed</div></div></div></div>
+<p class="formula">Formula: <code>kWh/day = watts / 1,000 x hours</code>; monthly cost = kWh/day x 30 x price. A typical 50-pint portable draws about 550 W running; small 20-25 pint units about 230-265 W. Hours means compressor-on time, not plugged-in time - a right-sized unit in a dried-out space cycles off and costs far less than its nameplate suggests.</p></article><article class="tool" id="t3"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14c2-2 4-2 6 0s4 2 6 0 4-2 4 0M4 19c2-2 4-2 6 0s4 2 6 0 4-2 4 0M12 3v6M8 6l4-3 4 3"/></svg></div><div><h3>3. Humidifier Size Calculator</h3><p>Gallons per day by the AHRI infiltration method.</p></div></div>
+<div class="fields"><div class="field"><label for="t3-area">Floor area to humidify (sq ft)</label><input id="t3-area" type="number" step="any" value="2000"></div><div class="field"><label for="t3-ceil">Ceiling height (ft)</label><input id="t3-ceil" type="number" step="any" value="8"></div><div class="field"><label for="t3-ach">Air changes per hour (0.5 tight, 1 average, 1.5 loose)</label><input id="t3-ach" type="number" step="any" value="0.5"></div><div class="field"><label for="t3-rh">Target indoor humidity at 70 F (%)</label><input id="t3-rh" type="number" step="any" value="35"></div><div class="field"><label for="t3-tout">Outdoor temperature (F)</label><input id="t3-tout" type="number" step="any" value="20"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Moisture to add</div><div class="big" id="t3-big">6.6 <small>gallons per day to hold 35%</small></div><div class="stats"><div class="stat"><div class="v" id="t3-s1">24.9 litres/day</div><div class="k">same output in litres</div></div><div class="stat"><div class="v" id="t3-s2">Console / small whole-house</div><div class="k">unit class that covers it</div></div></div></div>
+<p class="formula">AHRI Guideline F method: <code>lb/h = 0.075 x volume x air changes x (indoor - outdoor humidity ratio)</code>, gallons/day = lb/h x 24 / 8.34, indoor air at 70 F, outdoor air at 70% humidity. People, cooking and showers add roughly 1-2 gallons a day back, so the chart figures makers publish sit a little below this raw infiltration number in a lived-in house.</p></article><article class="tool" id="t4"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><div><h3>4. Air Purifier CADR Size Calculator</h3><p>Smoke CADR for your room and target air changes.</p></div></div>
+<div class="fields"><div class="field"><label for="t4-area">Room floor area (sq ft)</label><input id="t4-area" type="number" step="any" value="300"></div><div class="field"><label for="t4-ceil">Ceiling height (ft)</label><input id="t4-ceil" type="number" step="any" value="8"></div><div class="field"><label for="t4-ach">Target air changes per hour</label><input id="t4-ach" type="number" step="any" value="5"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Smoke CADR needed</div><div class="big" id="t4-big">200 <small>cfm smoke CADR minimum</small></div><div class="stats"><div class="stat"><div class="v" id="t4-s1">200 cfm</div><div class="k">AHAM two-thirds rule (8 ft ceiling)</div></div><div class="stat"><div class="v" id="t4-s2">300 cfm</div><div class="k">AHAM wildfire-smoke figure</div></div></div></div>
+<p class="formula">Formula: <code>CADR = target air changes x room volume / 60</code>. AHAM's shortcut - smoke CADR at least two-thirds of floor area at an 8 ft ceiling - works out to about 5 air changes an hour, the CDC's aim for clean air. For wildfire smoke AHAM recommends smoke CADR equal to the floor area. CADR is measured at the highest fan speed; the quiet speed you sleep with delivers less.</p></article><article class="tool" id="t5"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 6.5c-.8-1.2-2.6-2-5-2-3 0-5 1.6-5 3.7 0 5.1 10 2.7 10 7.1 0 2.1-2 3.7-5 3.7-2.4 0-4.2-.8-5-2"/></svg></div><div><h3>5. Air Purifier Running &amp; Filter Cost</h3><p>The yearly bill, split between electricity and filters.</p></div></div>
+<div class="fields"><div class="field"><label for="t5-watts">Power draw (watts)</label><input id="t5-watts" type="number" step="any" value="50"></div><div class="field"><label for="t5-hours">Hours run per day</label><input id="t5-hours" type="number" step="any" value="24"></div><div class="field"><label for="t5-price">Electricity price ($ per kWh)</label><input id="t5-price" type="number" step="any" value="0.18"></div><div class="field"><label for="t5-filter">Replacement filter price ($)</label><input id="t5-filter" type="number" step="any" value="60"></div><div class="field"><label for="t5-months">Months per filter</label><input id="t5-months" type="number" step="any" value="6"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Total yearly cost</div><div class="big" id="t5-big">$198.84 <small>per year, all-in</small></div><div class="stats"><div class="stat"><div class="v" id="t5-s1">$78.84/yr electricity</div><div class="k">electricity per year</div></div><div class="stat"><div class="v" id="t5-s2">$120.00/yr filters</div><div class="k">filters per year</div></div></div></div>
+<p class="formula">Formulas: <code>electricity/year = watts / 1,000 x hours x 365 x price</code>; <code>filters/year = filter price x 12 / months per filter</code>. Filters usually cost more than the electricity - price the exact replacement filter before buying the machine, and count a filter left in too long as lost CADR, not saved money.</p></article><article class="tool" id="t6"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.5 12a2 2 0 0 1-2 1.8h-7A2 2 0 0 1 6.5 20L5 8zM8 8a4 4 0 0 1 8 0"/></svg></div><div><h3>6. Dehumidifier Bucket Emptying</h3><p>How often the bucket fills at your removal rate.</p></div></div>
+<div class="fields"><div class="field"><label for="t6-bucket">Bucket size (gallons)</label><input id="t6-bucket" type="number" step="any" value="1.6"></div><div class="field"><label for="t6-pints">Water removed (pints per day)</label><input id="t6-pints" type="number" step="any" value="20"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Time to fill</div><div class="big" id="t6-big">15.4 <small>hours until the bucket is full</small></div><div class="stats"><div class="stat"><div class="v" id="t6-s1">10.9 empties/week</div><div class="k">trips to the sink</div></div><div class="stat"><div class="v" id="t6-s2">17.5 gallons/week</div><div class="k">water carried out</div></div></div></div>
+<p class="formula">Formula: <code>fill hours = bucket gallons x 8 pints / pints per day x 24</code>. Most portables stop when the bucket is full, so a fast fill rate also means hours spent switched off and humidity creeping back. A continuous-drain hose to a floor drain, or a condensate pump where there is no drain, removes both the chore and the downtime.</p></article></div></section>
+<section id="guides"><h2 class="sec">Guides</h2><p class="secsub">Three short guides with the arithmetic worked through, so every calculator can be checked by hand.</p>
+<article class="guide"><h3>Guide 1 — Pints are a test result, not a promise</h3>
+<p>A dehumidifier's pint rating is what it removed in a laboratory, and the laboratory changed. The old AHAM test ran at 80 F and 60% relative humidity - warm, wet air that gives up water easily. The DOE test used on labels since 2019 runs at 65 F, closer to a real basement, and the same machine scores roughly 30% fewer pints. Neither number is a lie; they are answers to different questions. What matters when shopping is comparing machines rated the same way, and sizing from a chart whose basis you know. The AHAM sizing chart behind Tool 1 matches area to dampness: at 500 sq ft, moderately damp needs 10 pints a day and extremely wet needs 16, with each extra 500 sq ft adding 4 to 7 pints depending on dampness.</p>
+<p class="worked"><b>Worked example:</b> a 1,000 sq ft basement, very damp, with a laundry tub adding moisture: chart value <b>17 pints/day</b>, plus 5 for the extra source = <b>22 pints/day</b> (about <b>10.4 litres</b>), so a 22-pint class portable is the smallest sensible buy, and a 35-pint class gives headroom for the wettest weeks. At 550 W running 8 hours a day that class of machine costs about <b>$23.76 a month</b> at $0.18/kWh - roughly <b>4 cents per pint</b> removed.</p>
+<p>One warning outranks sizing: at the wet and extremely wet levels, find and fix the water source first. A dehumidifier managing a leak is a pump you pay to run forever.</p></article>
+<article class="guide"><h3>Guide 2 — Winter air is thirsty because cold air is empty</h3>
+<p>Outdoor air at 20 F, even at 70% relative humidity, holds very little water - about 0.0016 pounds per pound of air. Heat that air to 70 F indoors and its relative humidity collapses; holding 35% at 70 F takes about 0.0054 pounds per pound. Every air change therefore imports a moisture debt, and a humidifier is sized by paying that debt continuously. That is the AHRI Guideline F method in Tool 3: volume times air changes times the humidity-ratio gap, converted at 8.34 pounds per gallon. House tightness dominates the answer - the same house needs about three times the water at 1.5 air changes an hour (loose, pre-war construction) as at 0.5 (tight).</p>
+<p class="worked"><b>Worked example:</b> 2,000 sq ft, 8 ft ceilings, 0.5 air changes an hour, 35% target at 70 F, 20 F outside: 16,000 cu ft x 0.5 x 0.075 lb/cu ft x a humidity-ratio gap of about 0.0038 = <b>2.29 lb/h</b>, which is <b>6.6 gallons a day</b> (24.9 litres). At 1.0 air changes the same house needs about <b>13.2 gallons a day</b>; at 1.5, about <b>19.8</b>. Occupants, cooking and showers return roughly 1-2 gallons a day, which is why manufacturers' charts sit slightly below the raw figure.</p>
+<p>Do not chase 50% in a cold snap: the EPA band is 30-50%, and the top of it condenses on cold glass and inside cold walls. Thirty to thirty-five percent is the winter target in a cold climate.</p></article>
+<article class="guide"><h3>Guide 3 — CADR, air changes, and the filter bill</h3>
+<p>An air purifier is not sized by the room area printed in its advertising but by smoke CADR - clean air delivery rate in cubic feet per minute, measured under ANSI/AHAM AC-1. AHAM's consumer rule is a smoke CADR of at least two-thirds of the floor area at an 8 ft ceiling, which is exactly 5 air changes per hour, the clean-air level the CDC suggests aiming for. The same arithmetic in general form is CADR = air changes x room volume / 60, so taller ceilings and higher targets scale the requirement directly. For wildfire smoke, AHAM recommends a smoke CADR equal to the full floor area. Two catches: CADR is measured at the highest fan speed, so the quiet overnight setting cleans far less air; and CADR says nothing about gases or odours, which depend on carbon mass no standard rates.</p>
+<p class="worked"><b>Worked example:</b> a 300 sq ft room, 8 ft ceiling, 5 air changes an hour: 5 x 2,400 / 60 = <b>200 cfm smoke CADR</b> minimum - the two-thirds rule gives the same 200, and the wildfire figure is <b>300 cfm</b>. Running a 50 W unit around the clock costs about <b>$78.84 a year</b> in electricity at $0.18/kWh, while a $60 filter every 6 months adds <b>$120 a year</b> - the filter, not the fan, is the running cost to shop on.</p>
+<p>Placement and a closed door matter as much as the rating: a purifier in the corner behind furniture, or cleaning a room open to the whole house, never delivers its laboratory air changes.</p></article>
+<div class="warn"><b>Safety and scope:</b> these are planning estimates from published sizing methods (AHAM, AHRI Guideline F, EPA humidity guidance), not medical advice, mold remediation, or a building-science assessment. Persistent damp means a water source to find and fix; visible mold, sewage or flood damage needs professional remediation guidance, not a bigger portable. Keep indoor humidity in the EPA's 30-50% band and lower it in cold weather to protect windows and walls.</div>
+</section>
+<section id="faq"><h2 class="sec">Frequently asked questions</h2><p class="secsub">Short answers, arithmetic included.</p><details><summary>What size dehumidifier do I need?</summary><div class="ans">Use the AHAM chart: match floor area to how damp the space is. A 1,000 sq ft space that is very damp (musty smell, damp spots) needs about 17 pints a day of capacity; add 5 pints for each extra moisture source such as a bathroom or laundry in the space, which makes 22 - the smallest common portable class. Moderately damp at the same area needs 14 pints, wet 20, extremely wet 23. Tool 1 interpolates the chart for your area and names the class to buy. Fix leaks and standing water first: no portable outruns a water source.</div></details><details><summary>Why do new dehumidifiers show fewer pints than old ones?</summary><div class="ans">The test changed, not the machines. Older AHAM pints were measured at 80 F and 60% relative humidity; since 2019 the US DOE rating tests at a cooler 65 F, so the identical unit carries a pint number roughly 30% lower on a new label. A unit sold years ago as 70-pint is about a 50-pint unit under today's rating. Compare labels from the same era, and when a sizing chart and a box disagree, check which test each number came from before deciding the chart is wrong.</div></details><details><summary>What humidity level should a home stay at?</summary><div class="ans">The US EPA guidance is below 60% relative humidity, ideally between 30% and 50%. Above that band mold and dust mites gain ground, especially on cold surfaces where local humidity runs higher than the room average. Below 30% the air feels dry, static builds up and wood furniture and flooring shrink. In cold winter weather aim at the lower half of the band - around 30-35% - because warmer, wetter indoor air condenses on cold window glass. A $15 hygrometer at breathing height on an interior wall tells you where you actually stand.</div></details><details><summary>How much does a dehumidifier cost to run?</summary><div class="ans">Multiply watts by hours run, divide by 1,000 for kilowatt-hours, then by your price per kWh. A typical 50-pint portable drawing 550 W and actually dehumidifying 8 hours a day uses 4.4 kWh a day - about $0.79 a day or $24 a month at $0.18 per kWh. The fairer comparison between models is cost per pint removed, which comes from the efficiency rating (IEF, litres per kWh): at the ENERGY STAR minimum of 2.01 L/kWh for mid-size units, removing a pint costs roughly 4 cents at that price. Tool 2 runs both figures.</div></details><details><summary>What size humidifier does a house need?</summary><div class="ans">Size by the moisture leaking out with exchanged air, not by the square footage printed on the box. The AHRI Guideline F method multiplies house volume by air changes per hour and by the humidity-ratio gap between indoor air (70 F at your target) and cold outdoor air. A 2,000 sq ft house with 8 ft ceilings, average tightness at 0.5 air changes an hour, holding 35% at 70 F while it is 20 F outside, loses about 6.6 gallons a day - a console or small whole-house unit. A loose, draughty house at 1.5 air changes needs roughly three times that. Tool 3 does the arithmetic.</div></details><details><summary>What CADR air purifier do I need for a room?</summary><div class="ans">AHAM's rule: smoke CADR (clean air delivery rate, in cubic feet per minute) at least two-thirds of the room's floor area in square feet, assuming an 8 ft ceiling. A 300 sq ft room needs a smoke CADR of 200 or more, which is about 5 air changes per hour - the level the CDC suggests aiming for. For wildfire smoke AHAM raises the bar to a smoke CADR equal to the floor area, 300 for that room. Use the smoke number, not dust or pollen, and remember CADR is measured at the highest, loudest fan speed. Tool 4 sizes by your target air changes.</div></details><details><summary>How much does an air purifier cost per year?</summary><div class="ans">Electricity is usually the smaller half. A 50 W purifier running around the clock uses 438 kWh a year, about $79 at $0.18 per kWh. Filters often cost more: a $60 filter replaced every 6 months is $120 a year, for a total near $199 a year. Before buying, price the replacement filter and its change interval for the exact model - two purifiers with identical CADR can differ by $100 a year in filter costs, and a filter left in past its life quietly strangles the airflow the CADR was measured with. Tool 5 splits the two costs.</div></details><details><summary>How often will I have to empty the dehumidifier bucket?</summary><div class="ans">Divide the bucket size in pints (gallons x 8) by the pints actually removed per day. A 1.6-gallon bucket holds 12.8 pints; removing 20 pints a day fills it in about 15 hours, so roughly 11 empties a week and 17.5 gallons carried to a sink. That chore is the strongest argument for a continuous-drain hose to a floor drain or condensate pump in a basement. Tool 6 works out your emptying rhythm before you commit to a bucket-only setup.</div></details></section>
+<section id="more"><h2 class="sec">More free calculators</h2><p class="secsub">Neighbouring collections from the same library.</p>
+<div class="links">
+<a href="https://activemuse5.github.io/duct-ventilation-calculators/">Duct &amp; Ventilation</a>
+<a href="https://activemuse5.github.io/window-door-energy-calculators/">Window &amp; Door Energy</a>
+<a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC</a>
+<a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy</a>
+<a href="https://activemuse5.github.io/gas-heating-bill-calculators/">Gas &amp; Heating Bill</a>
+<a href="https://activemuse5.github.io/insulation-heat-loss-calculators/">Insulation &amp; Heat Loss</a>
+<a href="https://activemuse5.github.io/">All calculators</a>
+</div></section>
+<section id="about"><h2 class="sec">About, privacy and terms</h2>
+<div class="trust">
+<div class="box"><h3>About</h3><p>Humidity &amp; Air Purifier Calculators is a free single page maintained by Janmesh Kumar, an individual in India - there is no company behind it. Each tool names the published method it follows (AHAM sizing chart, AHRI Guideline F, AHAM CADR guidance, EPA humidity band) and shows its formula, so the result can be checked rather than trusted. Outputs are planning estimates for comparing machines, not medical or remediation advice.</p>
+<p>Questions or corrections: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a></p></div>
+<div class="box"><h3>Privacy</h3><p>The numbers you type stay on your device; no calculator input is sent anywhere or stored. Visits are counted in aggregate with Google Analytics, and Google AdSense may serve advertising; both scripts load lazily, after a scroll, tap or click, or a few seconds in. There are no accounts, and no personal data is sold.</p></div>
+<div class="box"><h3>Terms</h3><p>Estimates here support purchase planning only. Manufacturer ratings for the exact model, the rating basis printed on its label (AHAM-era or DOE pints), filter specifications, and professional advice for mold, flooding or building moisture all outrank a web calculator. We accept no liability for decisions taken from an estimate.</p></div>
+<div class="box"><h3>Contact</h3><p>Found a formula you think is wrong, or a chart value that disagrees with a source? Write to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> with the calculator name and your inputs so the number can be reproduced.</p></div>
+<div class="box"><h3>Affiliate disclosure</h3><p>This page currently carries no affiliate links and earns nothing from any dehumidifier, humidifier, purifier or filter brand mentioned. If that ever changes, links will be disclosed here and beside the link, and no commercial arrangement will alter a formula, a default or a result.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p><strong>Humidity &amp; Air Purifier Calculators</strong> — free planning estimates, methods named, formulas on show.</p>
+<p>Maintained by Janmesh Kumar · <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> · <a href="https://activemuse5.github.io/">All calculator collections</a></p></div></footer>
+<script>
+function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+function set(id,t){document.getElementById(id).textContent=t;}
+function fmt(x,d){return x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function wRatio(tf,rh){var tc=(tf-32)*5/9;var ps=6.112*Math.exp(17.625*tc/(243.04+tc));var pw=Math.min(100,Math.max(0,rh))/100*ps;return 0.621945*pw/(1013.25-pw);}
+function calc(){
+ var lvl=Math.min(4,Math.max(1,Math.round(n('t1-level'))));
+ var base=[10,12,14,16][lvl-1],slope=[4,5,6,7][lvl-1];
+ var pints=Math.max(0,base+slope*(n('t1-area')-500)/500)+5*Math.max(0,n('t1-extra'));
+ document.getElementById('t1-big').innerHTML=fmt(pints,0)+' <small>pints per day capacity needed</small>';
+ set('t1-s1',fmt(pints*0.473176,1)+' litres/day');
+ set('t1-s2',pints<=22?'22-pint class':pints<=35?'35-pint class':pints<=50?'50-pint class':'Whole-home or two units');
+ var kwh2=n('t2-watts')/1000*n('t2-hours'),cost2=kwh2*30*n('t2-price');
+ document.getElementById('t2-big').innerHTML='$'+fmt(cost2,2)+' <small>per month to run</small>';
+ set('t2-s1',fmt(kwh2,2)+' kWh/day');
+ set('t2-s2',n('t2-pints')>0?fmt(kwh2*n('t2-price')/n('t2-pints')*100,1)+' cents/pint':'Enter pints removed');
+ var gap=wRatio(70,n('t3-rh'))-wRatio(n('t3-tout'),70);
+ var gal=Math.max(0,0.075*n('t3-area')*n('t3-ceil')*n('t3-ach')*gap)*24/8.34;
+ document.getElementById('t3-big').innerHTML=fmt(gal,1)+' <small>gallons per day to hold '+fmt(n('t3-rh'),0)+'%</small>';
+ set('t3-s1',fmt(gal*3.785,1)+' litres/day');
+ set('t3-s2',gal<=1?'Small room unit':gal<=5?'Room / console unit':gal<=9?'Console / small whole-house':gal<=17?'Whole-house bypass':'Whole-house steam / large');
+ var cadr=n('t4-ach')*n('t4-area')*n('t4-ceil')/60;
+ document.getElementById('t4-big').innerHTML=fmt(cadr,0)+' <small>cfm smoke CADR minimum</small>';
+ set('t4-s1',fmt(n('t4-area')*2/3,0)+' cfm');
+ set('t4-s2',fmt(n('t4-area'),0)+' cfm');
+ var elec5=n('t5-watts')/1000*n('t5-hours')*365*n('t5-price');
+ var filt5=n('t5-months')>0?n('t5-filter')*12/n('t5-months'):0;
+ document.getElementById('t5-big').innerHTML='$'+fmt(elec5+filt5,2)+' <small>per year, all-in</small>';
+ set('t5-s1','$'+fmt(elec5,2)+'/yr electricity');
+ set('t5-s2','$'+fmt(filt5,2)+'/yr filters');
+ var bucketPints=n('t6-bucket')*8;
+ var fillH=n('t6-pints')>0?bucketPints/n('t6-pints')*24:0;
+ document.getElementById('t6-big').innerHTML=(n('t6-pints')>0?fmt(fillH,1):'—')+' <small>hours until the bucket is full</small>';
+ set('t6-s1',bucketPints>0?fmt(n('t6-pints')*7/bucketPints,1)+' empties/week':'Enter a bucket size');
+ set('t6-s2',fmt(n('t6-pints')*7/8,1)+' gallons/week');
+}
+document.querySelectorAll('input').forEach(function(el){el.addEventListener('input',calc);});
+calc();
+</script></body></html>
